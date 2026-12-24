@@ -1,0 +1,5 @@
+{"route":"search","status":200,"milliseconds":42}
+{"route":"search","status":200,"milliseconds":51}
+{"route":"search","status":503,"milliseconds":890}
+{"route":"refresh","status":401,"milliseconds":120}
+{"route":"upload","status":0,"milliseconds":3000}
